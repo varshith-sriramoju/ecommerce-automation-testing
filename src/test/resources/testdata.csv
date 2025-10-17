@@ -1,0 +1,3 @@
+username,password,expected
+standard_user,secret_sauce,inventory
+invalid_user,wrong_pass,error
